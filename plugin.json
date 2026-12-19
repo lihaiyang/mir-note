@@ -1,0 +1,30 @@
+{
+  "id": "mir-note",
+  "name": "Note",
+  "version": "0.1.0",
+  "description": "用户与 Mirai 共同记录的备忘插件：纯 Markdown 笔记库（可读可 git）、轻量侧栏面板与 6 个 MCP 工具（列出/检索/读取/追加/改写/软删除），并只读扫描剪藏目录。",
+  "author": "MIR Community",
+  "main": "main.js",
+  "mainMain": "main-main.js",
+  "engines": {
+    "mir": ">=0.3.33"
+  },
+  "mcpServers": {
+    "note": {
+      "command": "node",
+      "args": [
+        "${pluginDir}/mcp-server.js"
+      ],
+      "env": {
+        "MIR_NOTE_DATA_DIR": "${pluginDataDir}"
+      },
+      "enabled": true
+    }
+  },
+  "skills": [
+    "skills/note"
+  ],
+  "rules": [
+    "rules/AGENTS.md"
+  ]
+}
